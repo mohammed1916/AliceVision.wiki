@@ -156,3 +156,247 @@ Call Stack (most recent call first):
 
 
 C:\Users\BBBS-AI-01\d\AliceVision\build>cmake -B . -S .. -DALICEVISION_BUILD_DOC=OFF -DALICEVISION_BUILD_NONFREE=OFF -DCMAKE_CXX_FLAGS="/arch:AVX2"
+
+
+---
+
+
+C:\Users\BBBS-AI-01\d\AliceVision>cmake -B build -S . -DCMAKE_BUILD_TYPE=Release -DALICEVISION_USE_CUDA=ON -DALICEVISION_USE_OPENMP=ON -DALICEVISION_USE_OPENCV=ON -DALICEVISION_BUILD_SOFTWARE=ON -DALICEVISION_BUILD_TESTS=OFF -DALICEVISION_BUILD_SWIG_BINDING=OFF -DALICEVISION_USE_OPENCV_SIFT=OFF -DCMAKE_CXX_FLAGS="/arch:AVX2" -DCMAKE_C_FLAGS="/arch:AVX2" -DCMAKE_TOOLCHAIN_FILE="C:\path\to\vcpkg\scripts\buildsystems\vcpkg.cmake"
+-- Running vcpkg install
+Loading dependency information for 153 packages...
+Detecting compiler hash for triplet x64-windows...
+^C
+C:\Users\BBBS-AI-01\d\AliceVision>cmake --build build --config Release --parallel
+MSBuild version 17.14.40+3e7442088 for .NET Framework
+
+  MeshDenoiser.vcxproj -> C:\Users\BBBS-AI-01\d\AliceVision\build\Windows-AMD64\Release\MeshDenoiser.exe
+  Scanning sources for module dependencies...
+  Scanning sources for module dependencies...
+  Scanning sources for module dependencies...
+  Scanning sources for module dependencies...
+  MeshSDFilter.vcxproj -> C:\Users\BBBS-AI-01\d\AliceVision\build\Windows-AMD64\Release\MeshSDFilter.exe
+  covdet.c
+  generic.c
+  host.c
+  imopv.c
+  imopv_sse2.c
+  mathop.c
+  mathop_avx.c
+  mathop_sse2.c
+  mser.c
+  random.c
+  scalespace.c
+  sift.c
+  stringop.c
+  Auto build dll exports
+  Scanning sources for module dependencies...
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\imopv_sse2.c(15,1): error C1189: #error:  "Compiling with SSE2 enabled, but no __SSE2__ defined" [C:\Users\BBBS-AI-01\d\AliceVision\build\
+src\nonFree\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_sse2.c(35,1): error C1189: #error:  Compiling SSE2 functions but SSE2 does not to be supported by the compiler. [C:\Users\BBBS-AI-0
+1\d\AliceVision\build\src\nonFree\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(59,14): error C2440: 'initializing': cannot convert from 'int' to '__m256d' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonF
+ree\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(85,12): error C2440: '=': cannot convert from 'int' to '__m256d' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonFree\sift\vl
+sift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(95,12): error C2440: '=': cannot convert from 'int' to '__m256d' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonFree\sift\vl
+sift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(76,12): error C2440: 'initializing': cannot convert from 'int' to '__m256d' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonF
+ree\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(83,16): error C2440: 'initializing': cannot convert from 'int' to '__m256d' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonF
+ree\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(84,16): error C2440: 'initializing': cannot convert from 'int' to '__m256d' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonF
+ree\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(91,16): error C2440: 'initializing': cannot convert from 'int' to '__m256d' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonF
+ree\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(92,16): error C2440: 'initializing': cannot convert from 'int' to '__m256d' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonF
+ree\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(93,16): error C2440: 'initializing': cannot convert from 'int' to '__m256d' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonF
+ree\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(94,16): error C2440: 'initializing': cannot convert from 'int' to '__m256d' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonF
+ree\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(133,12): error C2440: '=': cannot convert from 'int' to '__m256d' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonFree\sift\v
+lsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(150,12): error C2440: '=': cannot convert from 'int' to '__m256d' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonFree\sift\v
+lsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(120,12): error C2440: 'initializing': cannot convert from 'int' to '__m256d' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\non
+Free\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(129,16): error C2440: 'initializing': cannot convert from 'int' to '__m256d' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\non
+Free\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(130,16): error C2440: 'initializing': cannot convert from 'int' to '__m256d' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\non
+Free\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(131,16): error C2440: 'initializing': cannot convert from 'int' to '__m256d' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\non
+Free\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(142,16): error C2440: 'initializing': cannot convert from 'int' to '__m256d' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\non
+Free\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(143,16): error C2440: 'initializing': cannot convert from 'int' to '__m256d' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\non
+Free\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(144,16): error C2440: 'initializing': cannot convert from 'int' to '__m256d' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\non
+Free\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(146,16): error C2440: 'initializing': cannot convert from 'int' to '__m256d' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\non
+Free\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(147,16): error C2440: 'initializing': cannot convert from 'int' to '__m256d' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\non
+Free\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(148,16): error C2440: 'initializing': cannot convert from 'int' to '__m256d' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\non
+Free\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(179,12): error C2440: 'initializing': cannot convert from 'int' to '__m256d' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\non
+Free\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(186,16): error C2440: 'initializing': cannot convert from 'int' to '__m256d' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\non
+Free\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(187,16): error C2440: 'initializing': cannot convert from 'int' to '__m256d' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\non
+Free\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(196,16): error C2440: 'initializing': cannot convert from 'int' to '__m256d' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\non
+Free\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(197,16): error C2440: 'initializing': cannot convert from 'int' to '__m256d' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\non
+Free\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(199,16): error C2440: 'initializing': cannot convert from 'int' to '__m256d' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\non
+Free\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(200,16): error C2440: 'initializing': cannot convert from 'int' to '__m256d' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\non
+Free\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(225,12): error C2440: 'initializing': cannot convert from 'int' to '__m256d' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\non
+Free\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(233,16): error C2440: 'initializing': cannot convert from 'int' to '__m256d' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\non
+Free\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(234,16): error C2440: 'initializing': cannot convert from 'int' to '__m256d' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\non
+Free\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(235,16): error C2440: 'initializing': cannot convert from 'int' to '__m256d' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\non
+Free\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(236,16): error C2440: 'initializing': cannot convert from 'int' to '__m256d' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\non
+Free\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(246,16): error C2440: 'initializing': cannot convert from 'int' to '__m256d' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\non
+Free\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(247,16): error C2440: 'initializing': cannot convert from 'int' to '__m256d' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\non
+Free\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(248,16): error C2440: 'initializing': cannot convert from 'int' to '__m256d' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\non
+Free\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(250,16): error C2440: 'initializing': cannot convert from 'int' to '__m256d' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\non
+Free\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(251,16): error C2440: 'initializing': cannot convert from 'int' to '__m256d' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\non
+Free\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(252,16): error C2440: 'initializing': cannot convert from 'int' to '__m256d' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\non
+Free\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(253,16): error C2440: 'initializing': cannot convert from 'int' to '__m256d' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\non
+Free\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(53,10): error C2440: '=': cannot convert from 'int' to '__m256' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonFree\sift\vls
+ift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(52,14): error C2440: 'initializing': cannot convert from 'int' to '__m256' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonFr
+ee\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(85,12): error C2440: '=': cannot convert from 'int' to '__m256' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonFree\sift\vls
+ift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(95,12): error C2440: '=': cannot convert from 'int' to '__m256' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonFree\sift\vls
+ift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(76,12): error C2440: 'initializing': cannot convert from 'int' to '__m256' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonFr
+ee\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(83,16): error C2440: 'initializing': cannot convert from 'int' to '__m256' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonFr
+ee\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(84,16): error C2440: 'initializing': cannot convert from 'int' to '__m256' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonFr
+ee\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(91,16): error C2440: 'initializing': cannot convert from 'int' to '__m256' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonFr
+ee\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(92,16): error C2440: 'initializing': cannot convert from 'int' to '__m256' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonFr
+ee\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(93,16): error C2440: 'initializing': cannot convert from 'int' to '__m256' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonFr
+ee\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(94,16): error C2440: 'initializing': cannot convert from 'int' to '__m256' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonFr
+ee\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(133,12): error C2440: '=': cannot convert from 'int' to '__m256' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonFree\sift\vl
+sift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(150,12): error C2440: '=': cannot convert from 'int' to '__m256' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonFree\sift\vl
+sift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(120,12): error C2440: 'initializing': cannot convert from 'int' to '__m256' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonF
+ree\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(129,16): error C2440: 'initializing': cannot convert from 'int' to '__m256' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonF
+ree\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(130,16): error C2440: 'initializing': cannot convert from 'int' to '__m256' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonF
+ree\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(131,16): error C2440: 'initializing': cannot convert from 'int' to '__m256' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonF
+ree\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(142,16): error C2440: 'initializing': cannot convert from 'int' to '__m256' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonF
+ree\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(143,16): error C2440: 'initializing': cannot convert from 'int' to '__m256' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonF
+ree\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(144,16): error C2440: 'initializing': cannot convert from 'int' to '__m256' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonF
+ree\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(146,16): error C2440: 'initializing': cannot convert from 'int' to '__m256' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonF
+ree\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(147,16): error C2440: 'initializing': cannot convert from 'int' to '__m256' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonF
+ree\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(148,16): error C2440: 'initializing': cannot convert from 'int' to '__m256' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonF
+ree\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(179,12): error C2440: 'initializing': cannot convert from 'int' to '__m256' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonF
+ree\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(186,16): error C2440: 'initializing': cannot convert from 'int' to '__m256' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonF
+ree\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(187,16): error C2440: 'initializing': cannot convert from 'int' to '__m256' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonF
+ree\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(196,16): error C2440: 'initializing': cannot convert from 'int' to '__m256' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonF
+ree\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(197,16): error C2440: 'initializing': cannot convert from 'int' to '__m256' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonF
+ree\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(199,16): error C2440: 'initializing': cannot convert from 'int' to '__m256' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonF
+ree\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(200,16): error C2440: 'initializing': cannot convert from 'int' to '__m256' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonF
+ree\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(225,12): error C2440: 'initializing': cannot convert from 'int' to '__m256' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonF
+ree\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(233,16): error C2440: 'initializing': cannot convert from 'int' to '__m256' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonF
+ree\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(234,16): error C2440: 'initializing': cannot convert from 'int' to '__m256' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonF
+ree\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(235,16): error C2440: 'initializing': cannot convert from 'int' to '__m256' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonF
+ree\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(236,16): error C2440: 'initializing': cannot convert from 'int' to '__m256' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonF
+ree\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(246,16): error C2440: 'initializing': cannot convert from 'int' to '__m256' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonF
+ree\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(247,16): error C2440: 'initializing': cannot convert from 'int' to '__m256' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonF
+ree\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(248,16): error C2440: 'initializing': cannot convert from 'int' to '__m256' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonF
+ree\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(250,16): error C2440: 'initializing': cannot convert from 'int' to '__m256' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonF
+ree\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(251,16): error C2440: 'initializing': cannot convert from 'int' to '__m256' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonF
+ree\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(252,16): error C2440: 'initializing': cannot convert from 'int' to '__m256' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonF
+ree\sift\vlsift.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\src\nonFree\sift\vl\mathop_avx.c(253,16): error C2440: 'initializing': cannot convert from 'int' to '__m256' [C:\Users\BBBS-AI-01\d\AliceVision\build\src\nonF
+ree\sift\vlsift.vcxproj]
+  Auto build dll exports
+  main_svgSample.vcxproj -> C:\Users\BBBS-AI-01\d\AliceVision\build\Windows-AMD64\Release\main_svgSample.exe
+  Auto build dll exports
+  Auto build dll exports
+  aliceVision_lensCorrectionProfile.vcxproj -> C:\Users\BBBS-AI-01\d\AliceVision\build\Windows-AMD64\Release\aliceVision_lensCorrectionProfile.dll
+     Creating library C:/Users/BBBS-AI-01/d/AliceVision/build/Windows-AMD64/Release/aliceVision_sensorDB.lib and object C:/Users/BBBS-AI-01/d/AliceVision/build/Windows-AMD64/Release/aliceVisio
+  n_sensorDB.exp
+parseDatabase.obj : error LNK2019: unresolved external symbol "void __cdecl boost::throw_exception(class std::exception const &)" (?throw_exception@boost@@YAXAEBVexception@std@@@Z) referenced
+in function "public: class boost::iterator_range<class std::_String_iterator<class std::_String_val<struct std::_Simple_types<char> > > > __cdecl boost::function_n<class boost::iterator_range<
+class std::_String_iterator<class std::_String_val<struct std::_Simple_types<char> > > >,class std::_String_iterator<class std::_String_val<struct std::_Simple_types<char> > >,class std::_Stri
+ng_iterator<class std::_String_val<struct std::_Simple_types<char> > > >::operator()(class std::_String_iterator<class std::_String_val<struct std::_Simple_types<char> > >,class std::_String_i
+terator<class std::_String_val<struct std::_Simple_types<char> > >)const " (??R?$function_n@V?$iterator_range@V?$_String_iterator@V?$_String_val@U?$_Simple_types@D@std@@@std@@@std@@@boost@@V?$
+_String_iterator@V?$_String_val@U?$_Simple_types@D@std@@@std@@@std@@V34@@boost@@QEBA?AV?$iterator_range@V?$_String_iterator@V?$_String_val@U?$_Simple_types@D@std@@@std@@@std@@@1@V?$_String_ite
+rator@V?$_String_val@U?$_Simple_types@D@std@@@std@@@std@@0@Z) [C:\Users\BBBS-AI-01\d\AliceVision\build\src\aliceVision\sensorDB\aliceVision_sensorDB.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\build\Windows-AMD64\Release\aliceVision_sensorDB.dll : fatal error LNK1120: 1 unresolved externals [C:\Users\BBBS-AI-01\d\AliceVision\build\src\aliceVision\se
+nsorDB\aliceVision_sensorDB.vcxproj]
+     Creating library C:/Users/BBBS-AI-01/d/AliceVision/build/Windows-AMD64/Release/aliceVision_numeric.lib and object C:/Users/BBBS-AI-01/d/AliceVision/build/Windows-AMD64/Release/aliceVision
+  _numeric.exp
+     Creating library C:/Users/BBBS-AI-01/d/AliceVision/build/Windows-AMD64/Release/aliceVision_system.lib and object C:/Users/BBBS-AI-01/d/AliceVision/build/Windows-AMD64/Release/aliceVision_
+  system.exp
+gps.obj : error LNK2019: unresolved external symbol "void __cdecl boost::throw_exception(class std::exception const &)" (?throw_exception@boost@@YAXAEBVexception@std@@@Z) referenced in functio
+n "public: class boost::iterator_range<class std::_String_const_iterator<class std::_String_val<struct std::_Simple_types<char> > > > __cdecl boost::function_n<class boost::iterator_range<clas
+s std::_String_const_iterator<class std::_String_val<struct std::_Simple_types<char> > > >,class std::_String_const_iterator<class std::_String_val<struct std::_Simple_types<char> > >,class st
+d::_String_const_iterator<class std::_String_val<struct std::_Simple_types<char> > > >::operator()(class std::_String_const_iterator<class std::_String_val<struct std::_Simple_types<char> > >,
+class std::_String_const_iterator<class std::_String_val<struct std::_Simple_types<char> > >)const " (??R?$function_n@V?$iterator_range@V?$_String_const_iterator@V?$_String_val@U?$_Simple_type
+s@D@std@@@std@@@std@@@boost@@V?$_String_const_iterator@V?$_String_val@U?$_Simple_types@D@std@@@std@@@std@@V34@@boost@@QEBA?AV?$iterator_range@V?$_String_const_iterator@V?$_String_val@U?$_Simpl
+e_types@D@std@@@std@@@std@@@1@V?$_String_const_iterator@V?$_String_val@U?$_Simple_types@D@std@@@std@@@std@@0@Z) [C:\Users\BBBS-AI-01\d\AliceVision\build\src\aliceVision\numeric\aliceVision_num
+eric.vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\build\Windows-AMD64\Release\aliceVision_numeric.dll : fatal error LNK1120: 1 unresolved externals [C:\Users\BBBS-AI-01\d\AliceVision\build\src\aliceVision\num
+eric\aliceVision_numeric.vcxproj]
+Logger.obj : error LNK2019: unresolved external symbol "void __cdecl boost::throw_exception(class std::exception const &)" (?throw_exception@boost@@YAXAEBVexception@std@@@Z) referenced in func
+tion "public: __cdecl boost::detail::shared_count::shared_count<class std::basic_ostream<char,struct std::char_traits<char> > *,struct boost::null_deleter_ns::null_deleter>(class std::basic_os
+tream<char,struct std::char_traits<char> > *,struct boost::null_deleter_ns::null_deleter)" (??$?0PEAV?$basic_ostream@DU?$char_traits@D@std@@@std@@Unull_deleter@null_deleter_ns@boost@@@shared_c
+ount@detail@boost@@QEAA@PEAV?$basic_ostream@DU?$char_traits@D@std@@@std@@Unull_deleter@null_deleter_ns@2@@Z) [C:\Users\BBBS-AI-01\d\AliceVision\build\src\aliceVision\system\aliceVision_system.
+vcxproj]
+C:\Users\BBBS-AI-01\d\AliceVision\build\Windows-AMD64\Release\aliceVision_system.dll : fatal error LNK1120: 1 unresolved externals [C:\Users\BBBS-AI-01\d\AliceVision\build\src\aliceVision\syst
+em\aliceVision_system.vcxproj]
+
+
+
