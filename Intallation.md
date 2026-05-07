@@ -7,6 +7,8 @@ cmake -B build -S .. -G "Visual Studio 17 2022" -A x64 -T host=x64 -DCMAKE_TOOLC
 Build after stoping by passing vcpkg: 
 cmake -B . -S .. -DCMAKE_TOOLCHAIN_FILE="C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\buildsystems\vcpkg.cmake" -DVCPKG_TARGET_TRIPLET=x64-windows
 
+---
+
 cmake -B . -S .. -DCMAKE_TOOLCHAIN_FILE="C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\buildsystems\vcpkg.cmake" -DVCPKG_TARGET_TRIPLET=x64-windows -DALICEVISION_BUILD_DOC=OFF 
 
 because:
