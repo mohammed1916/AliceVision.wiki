@@ -8,6 +8,7 @@ Build after stoping by passing vcpkg:
 cmake -B . -S .. -DCMAKE_TOOLCHAIN_FILE="C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\buildsystems\vcpkg.cmake" -DVCPKG_TARGET_TRIPLET=x64-windows
 
 cmake -B . -S .. -DCMAKE_TOOLCHAIN_FILE="C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\buildsystems\vcpkg.cmake" -DVCPKG_TARGET_TRIPLET=x64-windows -DALICEVISION_BUILD_DOC=OFF 
+
 because:
 CMake version: 4.3
 -- ** ALICEVISION_BUILD_LIDAR: 'AUTO'
