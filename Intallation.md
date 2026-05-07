@@ -124,3 +124,35 @@ Call Stack (most recent call first):
 
 
 cmake -B . -S .. -DALICEVISION_BUILD_DOC=OFF -DALICEVISION_BUILD_NONFREE=OFF
+
+---
+
+
+C:\Users\BBBS-AI-01\d\AliceVision\build>cmake --install . --config Release --prefix ../install
+-- Installing: C:/Users/BBBS-AI-01/d/AliceVision/build/../install/include/aliceVision_dependencies
+-- Installing: C:/Users/BBBS-AI-01/d/AliceVision/build/../install/include/aliceVision_dependencies/htmlDoc
+-- Installing: C:/Users/BBBS-AI-01/d/AliceVision/build/../install/include/aliceVision_dependencies/htmlDoc/htmlDoc.hpp
+-- Installing: C:/Users/BBBS-AI-01/d/AliceVision/build/../install/include/aliceVision_dependencies/MeshSDFilter
+-- Installing: C:/Users/BBBS-AI-01/d/AliceVision/build/../install/include/aliceVision_dependencies/MeshSDFilter/EigenTypes.h
+-- Installing: C:/Users/BBBS-AI-01/d/AliceVision/build/../install/include/aliceVision_dependencies/MeshSDFilter/MeshNormalDenoising.h
+-- Installing: C:/Users/BBBS-AI-01/d/AliceVision/build/../install/include/aliceVision_dependencies/MeshSDFilter/MeshNormalFilter.h
+-- Installing: C:/Users/BBBS-AI-01/d/AliceVision/build/../install/include/aliceVision_dependencies/MeshSDFilter/MeshTypes.h
+-- Installing: C:/Users/BBBS-AI-01/d/AliceVision/build/../install/include/aliceVision_dependencies/MeshSDFilter/SDFilter.h
+-- Installing: C:/Users/BBBS-AI-01/d/AliceVision/build/../install/include/aliceVision_dependencies/vectorGraphics
+-- Installing: C:/Users/BBBS-AI-01/d/AliceVision/build/../install/include/aliceVision_dependencies/vectorGraphics/svgDrawer.hpp
+-- Installing: C:/Users/BBBS-AI-01/d/AliceVision/build/../install/include/aliceVision/dependencies//htmlDoc
+-- Installing: C:/Users/BBBS-AI-01/d/AliceVision/build/../install/include/aliceVision/dependencies//htmlDoc/htmlDoc.hpp
+-- Installing: C:/Users/BBBS-AI-01/d/AliceVision/build/../install/include/aliceVision/dependencies//vectorGraphics
+-- Installing: C:/Users/BBBS-AI-01/d/AliceVision/build/../install/include/aliceVision/dependencies//vectorGraphics/svgDrawer.hpp
+CMake Error at src/nonFree/sift/cmake_install.cmake:51 (file):
+  file INSTALL cannot find
+  "C:/Users/BBBS-AI-01/d/AliceVision/build/Windows-AMD64/Release/vlsift.dll":
+  File exists.
+Call Stack (most recent call first):
+  src/nonFree/cmake_install.cmake:37 (include)
+  src/cmake_install.cmake:51 (include)
+  cmake_install.cmake:37 (include)
+
+
+
+C:\Users\BBBS-AI-01\d\AliceVision\build>cmake -B . -S .. -DALICEVISION_BUILD_DOC=OFF -DALICEVISION_BUILD_NONFREE=OFF -DCMAKE_CXX_FLAGS="/arch:AVX2"
