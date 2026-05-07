@@ -399,4 +399,11 @@ C:\Users\BBBS-AI-01\d\AliceVision\build\Windows-AMD64\Release\aliceVision_system
 em\aliceVision_system.vcxproj]
 
 
+---
+
+single line:
+
+cmake -B build -S . -DCMAKE_BUILD_TYPE=Release -DALICEVISION_USE_CUDA=ON -DALICEVISION_USE_OPENMP=ON -DALICEVISION_USE_OPENCV=ON -DALICEVISION_BUILD_SOFTWARE=ON -DALICEVISION_BUILD_TESTS=OFF -DALICEVISION_BUILD_SWIG_BINDING=OFF -DALICEVISION_USE_OPENCV_SIFT=ON -DALICEVISION_USE_VLFEAT=OFF -DCMAKE_CXX_FLAGS="/arch:AVX2" -DCMAKE_C_FLAGS="/arch:AVX2" -DCMAKE_TOOLCHAIN_FILE="C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\buildsystems\vcpkg.cmake"
+
+
 
