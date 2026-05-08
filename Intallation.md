@@ -453,4 +453,14 @@ del build\CMakeCache.txt & rmdir /s /q build\CMakeFiles build\ALL_BUILD.dir buil
 cmake -B build -S . -DCMAKE_BUILD_TYPE=Release -DALICEVISION_USE_CUDA=ON -DALICEVISION_USE_OPENMP=ON -DALICEVISION_USE_OPENCV=ON -DALICEVISION_BUILD_SOFTWARE=ON -DALICEVISION_BUILD_TESTS=OFF -DALICEVISION_BUILD_SWIG_BINDING=ON -DALICEVISION_USE_OPENCV_SIFT=ON -DALICEVISION_USE_VLFEAT=OFF -DALICEVISION_BUILD_DOC=OFF -DCMAKE_TOOLCHAIN_FILE="C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\buildsystems\vcpkg.cmake"  -DCMAKE_INSTALL_PREFIX=./install
 
 
+---
+
+https://github.com/llvm/torch-mlir/issues/647 
+
+so 
+
+installed using pip: 
+
+https://github.com/pybind/pybind11
+
 
