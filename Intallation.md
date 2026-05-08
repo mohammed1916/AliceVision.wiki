@@ -423,3 +423,32 @@ cmake --build build --config Release
 cmake --install build --config Release
 
 ---
+
+
+  * RelativePoseEstimating (ModuleNotFoundError): No module named 'pyalicevision'
+C:\Users\BBBS-AI-01\d\AliceVision\install\share\meshroom\aliceVision\RelativePoseEstimating.py:5 <module>
+from pyalicevision import parallelization as avpar
+Traceback (most recent call last):
+  File "C:\Users\BBBS-AI-01\d\Meshroom\meshroom\core\__init__.py", line 97, in loadClasses
+    pluginMod = importlib.import_module(pluginModuleName, package=package.__name__)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\Lib\importlib\__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "C:\Users\BBBS-AI-01\d\AliceVision\install\share\meshroom\aliceVision\RelativePoseEstimating.py", line 5, in <module>
+    from pyalicevision import parallelization as avpar
+ModuleNotFoundError: No module named 'pyalicevision'
+
+
+so must compile with SWIG bindings: -DALICEVISION_BUILD_SWIG_BINDING=ON
+
+cmake -B build -S . -DCMAKE_BUILD_TYPE=Release -DALICEVISION_USE_CUDA=ON -DALICEVISION_USE_OPENMP=ON -DALICEVISION_USE_OPENCV=ON -DALICEVISION_BUILD_SOFTWARE=ON -DALICEVISION_BUILD_TESTS=OFF -DALICEVISION_BUILD_SWIG_BINDING=ON -DALICEVISION_USE_OPENCV_SIFT=ON -DALICEVISION_USE_VLFEAT=OFF -DALICEVISION_BUILD_DOC=OFF -DCMAKE_TOOLCHAIN_FILE="C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\buildsystems\vcpkg.cmake"  -DCMAKE_INSTALL_PREFIX=./install
+
+
+
