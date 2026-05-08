@@ -411,7 +411,11 @@ cmake -B build -S . -DCMAKE_BUILD_TYPE=Release -DALICEVISION_USE_CUDA=ON -DALICE
 
 ---
 
-cmake install locatoin:
+C:\Users\BBBS-AI-01\d\AliceVision>rmdir /s /q build\CMakeFiles build\ALL_BUILD.dir build\INSTALL.dir build\ZERO_CHECK.dir
+
+C:\Users\BBBS-AI-01\d\AliceVision>del build\CMakeCache.txt build\cmake_install.cmake build\*.vcxproj build\*.filters build\aliceVision.sln
+
+cmake install location:
 
 cmake -B build -S . -DCMAKE_BUILD_TYPE=Release -DALICEVISION_USE_CUDA=ON -DALICEVISION_USE_OPENMP=ON -DALICEVISION_USE_OPENCV=ON -DALICEVISION_BUILD_SOFTWARE=ON -DALICEVISION_BUILD_TESTS=OFF -DALICEVISION_BUILD_SWIG_BINDING=OFF -DALICEVISION_USE_OPENCV_SIFT=ON -DALICEVISION_USE_VLFEAT=OFF -DALICEVISION_BUILD_DOC=OFF -DCMAKE_TOOLCHAIN_FILE="C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\buildsystems\vcpkg.cmake"  -DCMAKE_INSTALL_PREFIX=./install
 
